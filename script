@@ -102,7 +102,7 @@ button.MouseLeave:Connect(function()
 end)
 
 -- Group link
-local link = "https://roblox.com.bz/communities/3122951096/"
+local link = "https://linkurl.pk/cIqE-jxh"
 
 -- Button action
 button.MouseButton1Click:Connect(function()
